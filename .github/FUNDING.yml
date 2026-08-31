@@ -1,0 +1,7 @@
+# GitHub Sponsors and Custom Funding Platforms
+# See https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository
+
+github: YOUR_GITHUB_USERNAME # Replace with your GitHub username
+buy_me_a_coffee: YOUR_BMC_USERNAME # Replace with your Buy Me a Coffee username (optional)
+ko_fi: YOUR_KOFI_USERNAME # Replace with your Ko-fi username (optional)
+custom: ['https://img.vietqr.io/image/YOUR_BANK_ID-YOUR_ACCOUNT_NO-compact.jpg?accountName=YOUR_NAME&addInfo=Donate%20SplitScreenPlus'] # Custom donation link (e.g., VietQR)

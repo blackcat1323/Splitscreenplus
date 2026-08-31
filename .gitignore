@@ -1,0 +1,6 @@
+.DS_Store
+.module_cache/
+SplitScreenPlus.app/
+SplitScreenPlus.zip
+*.log
+*~
