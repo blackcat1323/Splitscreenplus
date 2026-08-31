@@ -63,8 +63,8 @@ If this tool saves you time, consider buying the developer a coffee!
 ### 🇻🇳 Vietnam Users (Chuyển khoản trực tiếp VietQR)
 You can scan the QR code using any Vietnamese banking app (Momo, ViettelMoney, Techcombank, etc.) to donate directly:
 
-- **Momo**: <img src="assets/momo.jpg" width="200" alt="Quyên góp qua MoMo" />
-- **VietQR**: <img src="assets/vietqr.jpg" width="200" alt="Quyên góp qua VietQR" />
+- **Momo**: <img src="assets/momo1.jpg" width="200" alt="Quyên góp qua MoMo" />
+- **VietQR**: <img src="assets/vietqr1.jpg" width="200" alt="Quyên góp qua VietQR" />
 ---
 
 ## 🇻🇳 Tiếng Việt
